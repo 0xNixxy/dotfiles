@@ -3,24 +3,26 @@
   // workspace recommendations.
   // Extension identifier format: ${publisher}.${name}. Example: vscode.csharp
   "recommendations": [
-    // Remote Development Extension Pack, needed for VSCode in WSL & DevCons
-    "ms-vscode-remote.vscode-remote-extensionpack",
-    // Prettier code formatter
-    "esbenp.prettier-vscode",
-    // Markdown linter
-    "davidanson.vscode-markdownlint",
-    // JavaScript-type language linter
-    "dbaeumer.vscode-eslint",
-    // C++ tools
-    "ms-vscode.cpptools",
-    // Python tools
-    "ms-python.python",
-    "charliermarsh.ruff",
-    // Facilitate GitHub PR management
-    "github.vscode-pull-request-github",
     // Material Icon Theme
     "PKief.material-icon-theme",
     // Code spell checker with UK spelling diction
+    // WSL and DevContainers
+    "ms-vscode-remote.vscode-remote-extensionpack",
+    // GitHub
+    "github.vscode-github-actions",
+    "GitHub.vscode-pull-request-github",
+    // C/C++
+    "ms-vscode.cpptools-extension-pack",
+    "ms-vscode.cpptools-themes",
+    // Python
+    "ms-python.python",
+    "charliermarsh.ruff",
+    // Markdown
+    "davidanson.vscode-markdownlint",
+    // JavaScript + TypeScript
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    // Spellcheck
     "streetsidesoftware.code-spell-checker",
     "streetsidesoftware.code-spell-checker-british-english",
   ]
