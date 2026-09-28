@@ -89,6 +89,7 @@ fi
 
 # Install official python uv version manager
 # Use 'uv python install 3.xx' to install specific Python version
+# Use 'uv tool install ruff@latest' to install ruff formatter and linter
 if command -v uv >/dev/null 2>&1; then
   printf 'uv is already installed.\n'
 else
