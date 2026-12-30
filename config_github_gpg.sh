@@ -54,7 +54,7 @@ if command -v gpg >/dev/null 2>&1; then
   # Generate ECDSA signing key for GitHub
   printf 'Generate ECDSA signing key for GitHub:\n'
   printf '1. Select (10) ECC (sign only)\n'
-  printf '2. Select (3) NIST P-256\n'
+  printf '2. Select (4) NIST P-384\n'
   printf '3. Select preferred key expiry\n'
   printf '4. Enter your name and email as per git config\n'
   gpg --full-generate-key --expert
